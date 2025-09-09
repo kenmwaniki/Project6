@@ -1,0 +1,33 @@
+country,iso3,clade_status
+Gabon,GAB,MPXV with unknown clade
+Mozambique,MOZ,Clades Ib and II (a and/or b)
+South Africa,ZAF,Clades Ib and II (a and/or b)
+Congo,COG,"Clades Ia, Ib and II (a and/or b)"
+Democratic Republic of the Congo,COD,"Clades Ia, Ib and II (a and/or b)"
+Cameroon,CMR,Clades Ia and II (a and/or b)
+Angola,AGO,Clade Ib
+Burundi,BDI,Clade Ib
+Ethiopia,ETH,Clade Ib
+Kenya,KEN,Clade Ib
+Malawi,MWI,Clade Ib
+Rwanda,RWA,Clade Ib
+South Sudan,SSD,Clade Ib
+Uganda,UGA,Clade Ib
+United Republic Of Tanzania,TZA,Clade Ib
+United Republic of Tanzania,TZA,Clade Ib
+Zambia,ZMB,Clade Ib
+Zimbabwe,ZWE,Clade Ib
+Central African Republic,CAF,Clade Ia
+Sudan,SDN,Clade Ia
+Benin,BEN,Clade II (a and/or b)
+Côte d’Ivoire,CIV,Clade II (a and/or b)
+Egypt,EGY,Clade II (a and/or b)
+Gambia,GMB,Clade II (a and/or b)
+Ghana,GHA,Clade II (a and/or b)
+Guinea,GIN,Clade II (a and/or b)
+Liberia,LBR,Clade II (a and/or b)
+Mauritius,MUS,Clade II (a and/or b)
+Morocco,MAR,Clade II (a and/or b)
+Nigeria,NGA,Clade II (a and/or b)
+Sierra Leone,SLE,Clade II (a and/or b)
+Togo,TGO,Clade II (a and/or b)
